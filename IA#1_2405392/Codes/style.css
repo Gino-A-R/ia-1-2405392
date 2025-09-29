@@ -1,0 +1,181 @@
+:root
+{
+    --bg-colour:  #704EC0;
+    --brdr-colour: #584F6B;
+    --window-colour: #695696;;
+    --shadow-colour: #3C3A41;
+}
+
+.avatar-photo
+{
+    margin-top: 30px;
+    margin-left: 30px;
+    border-radius: 50%;
+    height: 200px;
+    width: 200px;
+    box-shadow: 3px 3px 5px #3C3A41;
+}
+
+/* TODO: What im trying to do here is to make my name centered and the nav elements below centered below it but all this to the right of the image remember to delete this before you submit to miss lol */
+
+body
+{
+    background-color: var(--bg-colour);
+}
+
+h1
+{
+    font-family: "Roboto";
+    color: white;
+    text-shadow: 2px 3px 2px var(--shadow-colour);
+}
+
+h2
+{
+    font-family: "Roboto";
+    color: white;
+    text-shadow: 2px 3px 2px var(--shadow-colour);
+}
+
+p
+{
+    font-family: "Roboto";
+    color: white;
+    text-shadow: 2px 3px 2px var(--shadow-colour);
+}
+
+nav
+{
+    font-family: "Roboto";
+    color: white;
+    text-shadow: 2px 3px 2px var(--shadow-colour);
+}
+
+ul
+{
+    font-family: "Roboto";
+    color: white;
+    text-shadow: 2px 3px 2px var(--shadow-colour);
+}
+
+a
+{
+    color:white;
+    text-shadow: 2px 3px 2px var(--shadow-colour);
+}
+
+.header-info
+{
+    display:flex;
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+
+
+.name
+{
+    margin: 0px;
+    font-size: 50px;
+    text-align: center;
+}
+.navigation
+{
+    
+    font-size: 20px;
+    text-align: center;
+}
+
+.header-text
+{
+    flex-grow: 1;
+}
+
+/* TODO: styling elements to look kinda like a window so this first one gives the position of where the things would align */
+.windows-box
+{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.window-title
+{
+    margin-top: 0px;
+}
+
+.window
+{
+    border-style: solid;
+    border-color: var(--brdr-colour);
+    border-width: 1px;
+    border-radius: 16px;
+    text-align: center;
+    padding: 30px;
+    background-color: var(--window-colour);
+    box-shadow: 3px 3px 5px var(--shadow-colour);
+    width: 300px;
+}
+
+/* Basically when you hover over these its supposed to grow */
+
+.interactables:hover
+{
+    transition:  0.3s;
+    transform: scale(1.2);
+}
+
+#resume-details
+{
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    
+}
+
+.resume
+{
+    height: 950px;
+    margin-bottom: 50px;
+}
+.resume-heading
+{
+    text-align: center;
+}
+
+.blog-heading
+{
+    margin-top: 100px;
+    margin-bottom: 50px;
+    font-size: 40px;
+    text-align: center;
+}
+
+.conversation-window-box
+{
+    display: flex;
+    justify-content: center;
+}
+
+.conversation-content
+{
+    border-style: solid;
+    border-color: var(--brdr-colour);
+    border-width: 1px;
+    border-radius: 16px;
+    padding: 20px;
+    background-color: var(--window-colour);
+    box-shadow: 3px 3px 5px var(--shadow-colour);
+    margin-bottom: 30px;
+    width: 1000px;
+}
+
+.conversation-photo
+{
+    margin-right: 20px;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+}
+
